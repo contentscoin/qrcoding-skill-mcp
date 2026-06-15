@@ -56,7 +56,7 @@ test -n "$QRCODING_API_KEY"
 | 앱 딥링크/유니버설 링크 QR (iOS/Android/데스크톱 분기) | `create_app_link` |
 | QR 보관/비활성화 | `archive_qr_code` |
 | QR 목록 조회 | `list_qr_codes` |
-| AI 이미지 오버레이 지시문 생성 | `compose_qr_overlay` |
+| AI 이미지 오버레이 지시문 생성 (이미지 툴 지정) | `compose_qr_overlay` (`imageTool`: gpt-image/gemini/codex) |
 | 스캔 가능성 검증 | `validate_qr_scanability` |
 | 분석 조회 (총 스캔) | `get_qr_analytics` |
 | 분석 상세 (추이/기기/국가/referrer) | `get_qr_analytics_detail` |
