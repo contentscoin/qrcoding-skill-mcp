@@ -43,7 +43,7 @@ test -n "$QRCODING_API_KEY"
 | QR 검색 | `search` |
 | 검색 결과 상세 조회 | `fetch` |
 | 이미지 삽입용 QR 준비 | `prepare_qr_for_image` |
-| QR 생성 (URL/텍스트/WiFi/vCard/이메일/SMS/전화/위치/일정) | `create_qr_code` |
+| QR 생성 (URL/텍스트/WiFi/vCard/이메일/SMS/전화/위치/일정; 디자인: 색·로고·shape·그라디언트·투명배경·프레임/CTA) | `create_qr_code` |
 | 일괄 생성 (캠페인) | `create_qr_batch` |
 | CSV 가져오기 | `import_qr_csv` |
 | 로고 검증/준비 | `upload_logo` |
@@ -56,10 +56,10 @@ test -n "$QRCODING_API_KEY"
 | 앱 딥링크/유니버설 링크 QR (iOS/Android/데스크톱 분기) | `create_app_link` |
 | QR 보관/비활성화 | `archive_qr_code` |
 | QR 목록 조회 | `list_qr_codes` |
-| AI 이미지 오버레이 지시문 생성 (이미지 툴 지정) | `compose_qr_overlay` (`imageTool`: gpt-image/gemini/codex) |
+| AI 이미지 오버레이 지시문 생성 (QR 자리를 장면에 설계-인) | `compose_qr_overlay` (`imageTool`: gpt-image/gemini/codex; `placement`: card/transparent/framed) |
 | 스캔 가능성 검증 | `validate_qr_scanability` |
 | 분석 조회 (총 스캔) | `get_qr_analytics` |
-| 분석 상세 (추이/기기/국가/referrer) | `get_qr_analytics_detail` |
+| 분석 상세 (추이/기기/OS/브라우저/국가/referrer) | `get_qr_analytics_detail` |
 | 계정/요금제 상태 조회 | `get_account_status` |
 
 ## 의도 매핑
