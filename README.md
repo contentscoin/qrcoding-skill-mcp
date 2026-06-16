@@ -1,4 +1,32 @@
-# qrcoding 스킬과 MCP
+# QR Coding — MCP server for QR codes (ChatGPT, Claude, Codex)
+
+Create, edit, render, route, and track **dynamic QR codes** from any AI agent over the **Model Context Protocol (MCP)** — or via REST. QR Coding (QR Agent Studio) is one of the few QR code generators an agent can operate directly, so ChatGPT, Claude / Claude Code, and Codex can make a QR code and change where it points after printing.
+
+- **Hosted MCP endpoint:** `https://qrcoding-skill-mcp.vercel.app/mcp` — Streamable HTTP, `x-api-key` auth
+- **Product:** https://www.qr-coding.com · **Guide:** https://www.qr-coding.com/qr-code-mcp
+- **Discovery:** Agent Skills index `/.well-known/agent-skills/index.json` · MCP server card `/.well-known/mcp/server-card.json` · OpenAPI `/openapi.json` · `/llms.txt`
+
+## What an agent can do
+
+- Create QR codes: URL, text, WiFi, vCard, email, SMS, phone, geo (location), calendar event
+- **Dynamic QR** — change the destination after printing (editable `/r/{slug}` redirect)
+- **Smart routing** — by device / country / language / schedule, A/B split, expiry, password gate
+- **Scan analytics** — time-series plus device, OS, browser, country, referrer
+- Branded center logos, bulk + CSV campaigns, SVG / PNG / PDF export, scannability validation
+
+## Quick connect (Claude Code / Codex)
+
+Add the MCP server and send your `qras_` API key as the `x-api-key` header (or the `QRCODING_API_KEY` env var):
+
+```json
+{ "mcpServers": { "qrcoding": { "url": "https://qrcoding-skill-mcp.vercel.app/mcp" } } }
+```
+
+Get an API key in the QR Agent Studio dashboard → **Skills & MCP → Connect**. For ChatGPT, add a custom connector with the connector URL the dashboard provides.
+
+---
+
+## qrcoding 스킬과 MCP
 
 ChatGPT + Codex, OpenAPI plugin, MCP client에서 QR Agent Studio를 쉽게 쓰기 위한 Agent Skills와 MCP 서버입니다.
 

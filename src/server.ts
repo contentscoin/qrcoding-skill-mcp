@@ -117,8 +117,10 @@ function mcpServerCard(request: RequestLike): RouteResponse {
   return json(200, {
     serverInfo: {
       name: "qrcoding-skill-mcp",
-      title: "qrcoding Skill MCP",
-      version: "0.1.0"
+      title: "QR Coding — QR code MCP server",
+      version: "0.1.0",
+      description:
+        "Create, edit, render, route, and analyze dynamic QR codes (URL, WiFi, vCard, email, SMS, phone, geo, calendar) over MCP — for ChatGPT, Claude, and Codex. Dynamic destinations, smart routing, scan analytics, branded logos, bulk/CSV, SVG/PNG/PDF."
     },
     endpoint: `${publicBaseUrl}/mcp`,
     transports: [
