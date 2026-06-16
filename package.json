@@ -9,7 +9,8 @@
     "install:skills": "node scripts/install.mjs",
     "mcp": "node mcp/qrcoding_mcp.mjs",
     "test": "vitest run",
-    "start": "node --import tsx api/index.ts"
+    "start": "node --import tsx api/index.ts",
+    "indexnow": "node scripts/indexnow-submit.mjs"
   },
   "dependencies": {
     "tsx": "^4.21.0"

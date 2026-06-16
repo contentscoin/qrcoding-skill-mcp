@@ -1,5 +1,5 @@
 import type { IncomingHttpHeaders, IncomingMessage, ServerResponse } from "node:http";
-import { getQrcodingBaseUrl } from "./config.js";
+import { getQrcodingBaseUrl, INDEXNOW_KEY } from "./config.js";
 import { digestSkill, skillArtifacts, skillMarkdown } from "./skill.js";
 
 type RouteResponse = {
@@ -200,6 +200,9 @@ export async function handleRequest(request: RequestLike): Promise<RouteResponse
   }
   if (path === "/robots.txt") {
     return text(200, ["User-agent: *", "Allow: /", "", "User-agent: GPTBot", "Allow: /", "User-agent: ClaudeBot", "Allow: /", "User-agent: PerplexityBot", "Allow: /", ""].join("\n"));
+  }
+  if (path === `/${INDEXNOW_KEY}.txt`) {
+    return text(200, INDEXNOW_KEY);
   }
   if (path === "/llms.txt") {
     return text(200, llmsTxt(request), "text/markdown; charset=utf-8");
